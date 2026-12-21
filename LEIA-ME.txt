@@ -1,0 +1,21 @@
+LU OMNILIFE — ATUALIZAÇÃO VISUAL E PÁGINA DE OPORTUNIDADE
+
+Arquivos:
+- index.html: catálogo com imagens de produtos em boa resolução, carregadas de URLs públicas de catálogo/lojas da marca.
+- oportunidade.html: página dedicada a desconto, revenda, organização, reembolsos, incentivos e cadastro.
+
+NOTAS:
+- As imagens são de fontes oficiais OMNILIFE quando disponível e de distribuidores/lojas OMNILIFE quando não foi localizada uma URL pública oficial direta. Confira se cada embalagem corresponde à versão atualmente vendida no Brasil.
+- Alguns produtos têm variações de embalagem/país. O catálogo deve ser conferido antes de divulgar.
+- O texto de oportunidade evita promessas de renda: 40% é máximo condicionado; reembolsos dependem do volume de compras elegível e regras; cadastro isolado não gera comissão; viagens e incentivos dependem de campanhas e qualificação.
+
+PUBLICAR NO GITHUB:
+1. Abra https://github.com/Luomnilife/lu-omnilife
+2. Add file > Upload files.
+3. Envie os dois arquivos: index.html e oportunidade.html.
+4. Clique em Commit changes.
+5. Aguarde o GitHub Pages e atualize com Ctrl+F5.
+
+Links:
+- Loja: https://luomnilife.github.io/lu-omnilife/
+- Oportunidade: https://luomnilife.github.io/lu-omnilife/oportunidade.html
