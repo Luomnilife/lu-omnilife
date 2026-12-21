@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7515a2">
+<meta name="description" content="Catálogo Lu Omnilife. Conheça os produtos e faça seu pedido pelo WhatsApp.">
+<title>Lu Omnilife | Luana Oliveira</title>
+<style>
+:root{--purple:#74169a;--purple2:#9822b7;--orange:#ff914d;--pink:#f52c9b;--ink:#21182a;--muted:#766d7d;--line:#eee7f0;--bg:#fcfafc;--green:#16834b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{color:inherit}.top{background:#24132f;color:#fff;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.2px}
+header{background:linear-gradient(120deg,#74169a 0%,#951eb3 54%,#ff914d 100%);color:#fff;padding:20px max(18px,calc((100vw - 1160px)/2)) 46px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1160px;margin:auto}
+.logo{font-weight:900;letter-spacing:.4px;font-size:19px}.logo span{color:#ffb16d}.navlinks{display:flex;gap:20px;font-size:13px;font-weight:700}.navlinks a{text-decoration:none}
+.hero{max-width:1160px;margin:46px auto 0;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:25px}
+.eyebrow{text-transform:uppercase;letter-spacing:2.5px;font-size:11px;font-weight:800;opacity:.85}
+h1{font-size:clamp(36px,6vw,66px);line-height:1.02;letter-spacing:-2px;margin:13px 0}
+.hero p{font-size:17px;line-height:1.6;max-width:570px;color:#f8eefa}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;padding:13px 19px;font-weight:800;cursor:pointer}
+.btn-white{background:#fff;color:var(--purple)}.btn-ghost{border:1px solid #ffffff9c;color:#fff}
+.hero-promo{background:var(--orange);border-radius:30px 30px 30px 8px;padding:25px;color:#fff;box-shadow:0 15px 40px #3b104833;transform:rotate(1deg)}
+.hero-promo small{font-weight:800;letter-spacing:2px}.hero-promo strong{display:block;font-size:clamp(35px,5vw,57px);line-height:1;margin:12px 0}.hero-promo p{font-weight:700;color:#fff;margin:0;font-size:17px}
+.promo-foot{font-size:10px!important;line-height:1.4!important;margin-top:15px!important;opacity:.9}
+main{max-width:1160px;margin:auto;padding:32px 18px 90px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:10px 0 20px}
+h2{font-size:29px;letter-spacing:-.7px;margin:0}.muted{color:var(--muted);font-size:14px;margin:6px 0 0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
+input,select{border:1px solid #e4dce8;background:#fff;border-radius:12px;padding:12px 14px;font-size:14px;min-width:180px;outline-color:var(--purple)}
+input{flex:1;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 20px #2c18330a;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #2c183314}
+.photo{height:205px;background:linear-gradient(145deg,#f8f2fa,#fff8f2);display:flex;align-items:center;justify-content:center;padding:12px}
+.photo img{max-width:100%;max-height:100%;object-fit:contain;mix-blend-mode:multiply}
+.photo .fallback{font-size:23px;color:#a68aaf;font-weight:900;letter-spacing:1px}
+.cardbody{padding:15px;display:flex;flex-direction:column;flex:1}
+.category{font-size:10px;color:var(--purple);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.card h3{font-size:17px;margin:6px 0}.desc{font-size:12px;line-height:1.5;color:var(--muted);min-height:37px}
+.price{font-size:22px;font-weight:900;margin:12px 0}
+.add{width:100%;background:var(--purple);color:#fff;border:0;border-radius:11px;padding:12px;font-weight:800;cursor:pointer}
+.add:hover{background:#5f117f}
+.cartbar{position:fixed;bottom:16px;right:16px;z-index:5;display:flex;gap:10px;align-items:center;background:#25142e;color:#fff;padding:12px 16px;border-radius:99px;box-shadow:0 8px 30px #0003;cursor:pointer;border:0;font-weight:800}
+.cartcount{background:var(--pink);padding:3px 8px;border-radius:99px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:48px 0}
+.info article{background:#f3edf6;border-radius:17px;padding:20px}.info h3{margin:0 0 7px}.info p{margin:0;color:#706477;font-size:13px;line-height:1.55}
+.retail{background:#291634;color:white;border-radius:24px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;margin:45px 0}
+.retail h2{font-size:30px}.retail p{color:#e3d7e8;max-width:630px;line-height:1.55}
+footer{background:#21132a;color:#fff;padding:35px 18px;text-align:center}
+footer p{color:#d6c8dc;font-size:12px;line-height:1.6}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:15px 0}
+.social a{color:#fff;text-decoration:none;border:1px solid #ffffff55;padding:10px 14px;border-radius:99px;font-size:13px;font-weight:700}
+.disclaimer{max-width:900px;margin:14px auto 0}
+.overlay{display:none;position:fixed;inset:0;background:#160c1dbb;z-index:10;justify-content:flex-end}
+.overlay.open{display:flex}.drawer{background:white;width:min(470px,100%);height:100%;padding:22px;overflow:auto}
+.drawerhead{display:flex;justify-content:space-between;align-items:center}.drawerhead button{border:0;background:#f3edf6;border-radius:50%;width:38px;height:38px;font-size:20px}
+.cartitem{display:grid;grid-template-columns:1fr auto;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;gap:8px;align-items:center}.qty button{border:0;background:#f1eaf4;border-radius:8px;width:28px;height:28px;font-weight:800}
+.total{font-size:22px;font-weight:900;margin:20px 0}.checkout{width:100%;background:var(--green);color:white;border:0;border-radius:12px;padding:15px;font-weight:900;font-size:15px}
+.empty{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-promo{max-width:560px}.navlinks{gap:12px}}
+@media(max-width:620px){header{padding:16px 16px 32px}.navlinks{display:none}.hero{margin-top:30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:160px}.cardbody{padding:11px}.card h3{font-size:15px}.desc{font-size:11px}.price{font-size:19px}.info{grid-template-columns:1fr}.retail{display:block;padding:22px}.section-head{align-items:start}h2{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="top">ATENDIMENTO DIRETO COM LUANA OLIVEIRA · PEDIDOS PELO WHATSAPP</div>
+<header>
+ <nav class="nav">
+  <div class="logo">LU <span>OMNILIFE</span></div>
+  <div class="navlinks"><a href="#catalogo">PRODUTOS</a><a href="#revenda">REVENDER</a><a href="#contato">CONTATO</a></div>
+ </nav>
+ <section class="hero">
+  <div>
+   <div class="eyebrow">Distribuidora independente · Luana Oliveira</div>
+   <h1>Seu cuidado.<br>Seu próximo passo.</h1>
+   <p>Conheça os produtos Omnilife, escolha seus favoritos e envie seu pedido diretamente para mim. Atendimento próximo, simples e pelo WhatsApp.</p>
+   <div class="hero-actions"><a class="btn btn-white" href="#catalogo">EXPLORAR PRODUTOS</a><a class="btn btn-ghost" href="#revenda">QUERO REVENDER</a></div>
+  </div>
+  <aside class="hero-promo">
+   <small>CONDIÇÃO ESPECIAL</small>
+   <strong>ATÉ 40% OFF*</strong>
+   <p>Para consumo ou revenda</p>
+   <p class="promo-foot">Consulte as condições de cadastro, categoria e campanha vigentes. O desconto máximo não se aplica necessariamente a todos os produtos.</p>
+   <a class="btn btn-white" style="margin-top:15px" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20saber%20como%20funciona%20o%20desconto%20de%20at%C3%A9%2040%25.">CONSULTAR DESCONTO</a>
+  </aside>
+ </section>
+</header>
+<main>
+ <section id="catalogo">
+  <div class="section-head"><div><h2>Catálogo de produtos</h2><p class="muted">Escolha os itens e monte seu pedido.</p></div><div class="muted">24 produtos disponíveis no catálogo</div></div>
+  <div class="tools">
+   <input id="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
+   <select id="category" aria-label="Filtrar categoria"><option value="">Todas as categorias</option></select>
+  </div>
+  <div id="grid" class="grid"></div><div id="empty" class="empty" hidden>Nenhum produto encontrado.</div>
+ </section>
+ <section class="info">
+  <article><h3>Escolha com facilidade</h3><p>Veja os produtos, pesquise pelo nome e adicione ao seu pedido.</p></article>
+  <article><h3>Atendimento humano</h3><p>Seu pedido é enviado para o WhatsApp da Luana para confirmar disponibilidade, entrega e pagamento.</p></article>
+  <article><h3>Informação transparente</h3><p>Consulte rótulos, ingredientes, porções e orientações oficiais antes de comprar.</p></article>
+ </section>
+ <section class="retail" id="revenda">
+  <div><div class="eyebrow">Uma oportunidade independente</div><h2>Quer conhecer a revenda?</h2><p>Converse comigo para entender cadastro, condições comerciais, descontos e como funciona a atividade de distribuidor independente. Não há garantia de renda; resultados dependem das vendas e das despesas.</p></div>
+  <a class="btn btn-white" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20conhecer%20a%20oportunidade%20de%20revenda%20Omnilife.">QUERO SABER MAIS</a>
+ </section>
+ <section id="contato" class="section-head"><div><h2>Vamos conversar?</h2><p class="muted">Fale diretamente com Luana Oliveira.</p></div><a class="btn" style="background:#16834b;color:white" href="https://wa.me/5569999165081">CHAMAR NO WHATSAPP</a></section>
+</main>
+<footer>
+ <div class="logo">LU <span>OMNILIFE</span></div>
+ <div class="social">
+  <a href="https://www.instagram.com/luomnilife/" target="_blank" rel="noopener">Instagram @luomnilife</a>
+  <a href="https://share.google/mxwTHJD9iGb4Q3sur" target="_blank" rel="noopener">Perfil no Google</a>
+  <a href="https://wa.me/5569999165081" target="_blank" rel="noopener">WhatsApp</a>
+ </div>
+ <p class="disclaimer">Site de distribuidora independente. Não é o portal corporativo da OMNILIFE. Produtos nutricionais não são medicamentos. Imagens ilustrativas dos produtos obtidas em páginas e materiais oficiais da marca; podem ocorrer variações de embalagem. Preços transcritos da tabela enviada pela distribuidora e sujeitos à confirmação. Disponibilidade, frete, pagamento, descontos e condições comerciais serão confirmados no atendimento.</p>
+ <p>© <span id="year"></span> Lu Omnilife · Luana Oliveira</p>
+</footer>
+<button class="cartbar" id="openCart">MEU PEDIDO <span class="cartcount" id="count">0</span></button>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Seu pedido">
+ <div class="drawer">
+  <div class="drawerhead"><h2>Seu pedido</h2><button id="closeCart" aria-label="Fechar">×</button></div>
+  <p class="muted">Revise os produtos e envie sua lista para o WhatsApp.</p>
+  <div id="cartItems"></div>
+  <div class="total" id="total">Total: R$ 0,00</div>
+  <button class="checkout" id="checkout">ENVIAR PEDIDO PELO WHATSAPP</button>
+  <p class="muted">O envio abre uma conversa com Luana. Valores, disponibilidade, entrega e pagamento serão confirmados no atendimento.</p>
+ </div>
+</div>
+<script>
+const products = [{"name": "FEM", "price": 385, "category": "Bem-estar", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41719367305620", "desc": "Suplemento alimentar em pó sabor morango. Consulte ingredientes e orientações no rótulo."}, {"name": "HOMO", "price": 385, "category": "Bem-estar", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41714314232468", "desc": "Suplemento alimentar em pó sabor maçã verde. Consulte ingredientes e orientações no rótulo."}, {"name": "AOE CX", "price": 260, "category": "Nutrição diária", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41715215515540", "desc": "Apresentação em caixa. Consulte composição, porção e modo de preparo no rótulo."}, {"name": "OMNIVIU", "price": 265, "category": "Vitaminas e minerais", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41719673670292", "desc": "Suplemento alimentar em pó sabor amora. Consulte ingredientes e orientações no rótulo."}, {"name": "UZO", "price": 500, "category": "Nutrição diária", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/360091818951", "desc": "Suplemento alimentar em pó sabor baunilha. Consulte ingredientes e orientações no rótulo."}, {"name": "AOE LIQ", "price": 135, "category": "Nutrição diária", "image": "https://s3-us-west-2.amazonaws.com/omnilife-products/countries/bra/thumbnail/4260044.png", "desc": "Apresentação líquida. Consulte ingredientes e orientações no rótulo."}, {"name": "KENYAN", "price": 300, "category": "Vitaminas e minerais", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41719234072724", "desc": "Suplemento alimentar em pó sabor lima-limão. Consulte ingredientes e orientações no rótulo."}, {"name": "MAGNUS EV", "price": 230, "category": "Energia e rotina", "image": "https://s3-us-west-2.amazonaws.com/omnilife-products/countries/bra/thumbnail/2005707.png", "desc": "Suplemento alimentar em pó sabor laranja, limão e cereja. Consulte ingredientes e orientações no rótulo."}, {"name": "STARBIEN", "price": 205, "category": "Vitaminas e minerais", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41716044357268", "desc": "Suplemento alimentar em pó sabor laranja. Consulte ingredientes e orientações no rótulo."}, {"name": "ONECMIX", "price": 230, "category": "Vitaminas e minerais", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41713663168660", "desc": "Suplemento alimentar em pó sabor manga. Consulte ingredientes e orientações no rótulo."}, {"name": "MAGNUS SUP", "price": 230, "category": "Energia e rotina", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/360091745751", "desc": "Suplemento alimentar. Consulte ingredientes e orientações no rótulo."}, {"name": "FIBER", "price": 330, "category": "Fibras", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41714517280276", "desc": "Suplemento alimentar em pó sabor pêssego. Consulte ingredientes e orientações no rótulo."}, {"name": "EGO 10", "price": 56, "category": "Energia e rotina", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41719931969172", "desc": "Produto nutricional pronto para beber, sabor tropical. Consulte o rótulo."}, {"name": "TEATINO", "price": 240, "category": "Café e chá", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41715909392404", "desc": "Produto nutricional sabor limão. Consulte ingredientes e orientações no rótulo."}, {"name": "OMNIPLUS", "price": 320, "category": "Vitaminas e minerais", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41712863206036", "desc": "Suplemento alimentar em pó sabor açaí. Consulte ingredientes e orientações no rótulo."}, {"name": "DOLCVITA", "price": 240, "category": "Fibras", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41714960566036", "desc": "Suplemento alimentar em pó sabor toranja. Consulte ingredientes e orientações no rótulo."}, {"name": "CAFELIFE", "price": 180, "category": "Café e chá", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41719489699476", "desc": "Suplemento alimentar com café. Consulte ingredientes e orientações no rótulo."}, {"name": "P+MAKER", "price": 340, "category": "Nutrição diária", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41716126637716", "desc": "Suplemento alimentar em pó sabor laranja. Consulte ingredientes e orientações no rótulo."}, {"name": "AQTUA", "price": 370, "category": "Energia e rotina", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41715718916500", "desc": "Suplemento alimentar em pó sabor tangerina. Consulte ingredientes e orientações no rótulo."}, {"name": "SHAKE", "price": 260, "category": "Nutrição diária", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/360091812871", "desc": "Suplemento alimentar sabor cookies e creme. Consulte ingredientes e orientações no rótulo."}, {"name": "EGOLIFE", "price": 205, "category": "Nutrição diária", "image": "https://creoomnilife.zendesk.com/hc/article_attachments/41714674313876", "desc": "Suplemento alimentar em pó sabor abacaxi. Consulte ingredientes e orientações no rótulo."}, {"name": "OMNIOST", "price": 300, "category": "Vitaminas e minerais", "image": "https://s3-us-west-2.amazonaws.com/omnilife-products/countries/bra/thumbnail/6571959.png", "desc": "Suplemento alimentar em pó sabor banana. Consulte ingredientes e orientações no rótulo."}, {"name": "PUMP", "price": 260, "category": "Nutrição diária", "image": "https://s3-us-west-2.amazonaws.com/omnilife-products/countries/bra/thumbnail/5470043.png", "desc": "Suplemento alimentar. Consulte ingredientes e orientações no rótulo."}, {"name": "OMNIMIX", "price": 350, "category": "Nutrição diária", "image": "https://s3-us-west-2.amazonaws.com/omnilife-products/countries/bra/thumbnail/3178516.png", "desc": "Suplemento alimentar. Consulte ingredientes e orientações no rótulo."}];
+const phone="5569999165081";
+const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const grid=document.getElementById("grid"), search=document.getElementById("search"), category=document.getElementById("category");
+const cart=new Map();
+[...new Set(products.map(p=>p.category))].sort().forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;category.appendChild(o)});
+function render(){
+ const q=search.value.toLowerCase().trim(), c=category.value;
+ const filtered=products.filter(p=>(p.name.toLowerCase().includes(q)||p.category.toLowerCase().includes(q))&&(!c||p.category===c));
+ grid.innerHTML=filtered.map((p)=>`<article class="card"><div class="photo"><img loading="lazy" src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="fallback" style="display:none">${p.name}</span></div><div class="cardbody"><div class="category">${p.category}</div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${money(p.price)}</div><button class="add" data-name="${p.name}">ADICIONAR AO PEDIDO</button></div></article>`).join("");
+ document.getElementById("empty").hidden=filtered.length>0;
+ document.querySelectorAll(".add").forEach(b=>b.addEventListener("click",()=>{cart.set(b.dataset.name,(cart.get(b.dataset.name)||0)+1);updateCart();b.textContent="ADICIONADO ✓";setTimeout(()=>b.textContent="ADICIONAR AO PEDIDO",900)}));
+}
+function updateCart(){
+ const totalQty=[...cart.values()].reduce((a,b)=>a+b,0);document.getElementById("count").textContent=totalQty;
+ const items=[...cart.entries()];const box=document.getElementById("cartItems");
+ if(!items.length){box.innerHTML='<div class="empty">Seu pedido ainda está vazio. Adicione produtos ao catálogo.</div>'}
+ else{box.innerHTML=items.map(([name,qty])=>{const p=products.find(x=>x.name===name);return `<div class="cartitem"><div><strong>${name}</strong><br><small>${money(p.price)} cada</small></div><div class="qty"><button data-op="minus" data-name="${name}">−</button><b>${qty}</b><button data-op="plus" data-name="${name}">+</button></div></div>`}).join("")}
+ const total=items.reduce((sum,[name,qty])=>sum+products.find(p=>p.name===name).price*qty,0);
+ document.getElementById("total").textContent="Total: "+money(total);
+ box.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{const n=b.dataset.name,qty=cart.get(n)||0;if(b.dataset.op==="minus"&&qty<=1)cart.delete(n);else cart.set(n,qty+(b.dataset.op==="plus"?1:-1));updateCart()}));
+}
+search.addEventListener("input",render);category.addEventListener("change",render);
+document.getElementById("openCart").onclick=()=>document.getElementById("overlay").classList.add("open");
+document.getElementById("closeCart").onclick=()=>document.getElementById("overlay").classList.remove("open");
+document.getElementById("overlay").addEventListener("click",e=>{if(e.target.id==="overlay")e.currentTarget.classList.remove("open")});
+document.getElementById("checkout").onclick=()=>{
+ if(!cart.size){alert("Adicione pelo menos um produto ao pedido.");return}
+ const lines=[...cart.entries()].map(([name,qty])=>{const p=products.find(x=>x.name===name);return `• ${qty}x ${name} — ${money(p.price*qty)}`});
+ const total=[...cart.entries()].reduce((s,[name,qty])=>s+products.find(p=>p.name===name).price*qty,0);
+ const msg=`Olá, Luana! Quero fazer este pedido pela Lu Omnilife:\n\n${lines.join("\n")}\n\nTotal estimado: ${money(total)}\n\nPor favor, confirme disponibilidade, entrega e pagamento.`;
+ window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+};
+document.getElementById("year").textContent=new Date().getFullYear();
+render();updateCart();
+</script>
+</body></html>
