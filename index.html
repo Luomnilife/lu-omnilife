@@ -1,9 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#7515a2">
-<meta name="description" content="Catálogo Lu Omnilife. Conheça os produtos e faça seu pedido pelo WhatsApp.">
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#7515a2" name="theme-color"/>
+<meta content="Catálogo Lu Omnilife. Conheça os produtos e faça seu pedido pelo WhatsApp." name="description"/>
 <title>Lu Omnilife | Luana Oliveira</title>
 <style>
 :root{--purple:#74169a;--purple2:#9822b7;--orange:#ff914d;--pink:#f52c9b;--ink:#21182a;--muted:#766d7d;--line:#eee7f0;--bg:#fcfafc;--green:#16834b}
@@ -66,293 +67,299 @@ footer p{color:#d6c8dc;font-size:12px;line-height:1.6}
 
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{grid-template-columns:1fr}.hero-promo{max-width:560px}.navlinks{gap:12px}}
 @media(max-width:620px){.delivery-strip{grid-template-columns:1fr;margin-top:14px}header{padding:16px 16px 32px}.navlinks{display:none}.hero{margin-top:30px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:160px}.cardbody{padding:11px}.card h3{font-size:15px}.desc{font-size:11px}.price{font-size:19px}.info{grid-template-columns:1fr}.retail{display:block;padding:22px}.section-head{align-items:start}h2{font-size:25px}}
+
+/* Correção de visibilidade do catálogo */
+#catalogo #grid{display:grid!important;visibility:visible!important;opacity:1!important}
+#catalogo #grid>.card{display:flex;visibility:visible;opacity:1;min-width:0}
+#catalogo #grid>.card[hidden]{display:none!important}
+#catalogo .photo{position:relative;min-height:205px;overflow:hidden}
+#catalogo .photo .fallback{display:flex}
+#catalogo .photo img{z-index:1;background:#fff}
 </style>
 </head>
 <body>
 <div class="top">ATENDIMENTO DIRETO COM LUANA OLIVEIRA · PEDIDOS PELO WHATSAPP</div>
 <header>
- <nav class="nav">
-  <div class="logo">LU <span>OMNILIFE</span></div>
-  <div class="navlinks"><a href="#catalogo">PRODUTOS</a><a href="oportunidade.html">GANHE ATÉ 40%</a><a href="#contato">CONTATO</a></div>
- </nav>
- <section class="hero">
-  <div>
-   <div class="eyebrow">Distribuidora independente · Luana Oliveira</div>
-   <h1>Seu cuidado.<br>Seu próximo passo.</h1>
-   <p>Conheça os produtos Omnilife, escolha seus favoritos e envie seu pedido diretamente para mim. Atendimento próximo, simples e pelo WhatsApp.</p>
-   <div class="hero-actions"><a class="btn btn-white" href="#catalogo">EXPLORAR PRODUTOS</a><a class="btn btn-ghost" href="oportunidade.html">QUERO CONHECER A OPORTUNIDADE</a></div>
-  </div>
-  <aside class="hero-promo">
-   <small>CONDIÇÃO ESPECIAL</small>
-   <strong>ATÉ 40% DE DESCONTO*</strong>
-   <p>COMPRE COM DESCONTO. VENDA. DESENVOLVA SUA REDE.</p>
-   <p class="promo-foot">*Desconto máximo condicionado à qualificação e às regras vigentes da OMNILIFE. Não é automático nem garantido em todas as compras.</p>
-   <a class="btn btn-white" style="margin-top:15px" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20saber%20como%20funciona%20o%20desconto%20de%20at%C3%A9%2040%25.">VEJA COMO CONSEGUIR</a>
-  </aside>
- </section>
-</header>
-
-<section class="delivery-strip" aria-label="Informações de entrega">
- <div><strong>ENTREGAMOS EM TODO O BRASIL</strong><span>Prazo nacional informado: até 5 dias, sujeito à confirmação do CEP e da modalidade de envio.</span></div>
- <div><strong>ENTREGA INTERNACIONAL</strong><span>Consulte países atendidos, frete e prazo pelo WhatsApp.</span></div>
- <div><strong>DESCONTOS PODEM SER APLICADOS</strong><span>Peça sua cotação e consulte as condições especiais disponíveis.</span></div>
+<nav class="nav">
+<div class="logo">LU <span>OMNILIFE</span></div>
+<div class="navlinks"><a href="#catalogo">PRODUTOS</a><a href="oportunidade.html">GANHE ATÉ 40%</a><a href="#contato">CONTATO</a></div>
+</nav>
+<section class="hero">
+<div>
+<div class="eyebrow">Distribuidora independente · Luana Oliveira</div>
+<h1>Seu cuidado.<br/>Seu próximo passo.</h1>
+<p>Conheça os produtos Omnilife, escolha seus favoritos e envie seu pedido diretamente para mim. Atendimento próximo, simples e pelo WhatsApp.</p>
+<div class="hero-actions"><a class="btn btn-white" href="#catalogo">EXPLORAR PRODUTOS</a><a class="btn btn-ghost" href="oportunidade.html">QUERO CONHECER A OPORTUNIDADE</a></div>
+</div>
+<aside class="hero-promo">
+<small>CONDIÇÃO ESPECIAL</small>
+<strong>ATÉ 40% DE DESCONTO*</strong>
+<p>COMPRE COM DESCONTO. VENDA. DESENVOLVA SUA REDE.</p>
+<p class="promo-foot">*Desconto máximo condicionado à qualificação e às regras vigentes da OMNILIFE. Não é automático nem garantido em todas as compras.</p>
+<a class="btn btn-white" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20saber%20como%20funciona%20o%20desconto%20de%20at%C3%A9%2040%25." style="margin-top:15px">VEJA COMO CONSEGUIR</a>
+</aside>
 </section>
-
+</header>
+<section aria-label="Informações de entrega" class="delivery-strip">
+<div><strong>ENTREGAMOS EM TODO O BRASIL</strong><span>Prazo nacional informado: até 5 dias, sujeito à confirmação do CEP e da modalidade de envio.</span></div>
+<div><strong>ENTREGA INTERNACIONAL</strong><span>Consulte países atendidos, frete e prazo pelo WhatsApp.</span></div>
+<div><strong>DESCONTOS PODEM SER APLICADOS</strong><span>Peça sua cotação e consulte as condições especiais disponíveis.</span></div>
+</section>
 <main>
- <section id="catalogo">
-  <div class="section-head"><div><h2>Catálogo de produtos</h2><p class="muted">Preços informados pela distribuidora. Escolha os itens e monte seu pedido.</p></div><div class="muted">24 produtos · preços atualizados</div></div>
-  <div class="tools">
-   <input id="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
-   <select id="category" aria-label="Filtrar categoria"><option value="">Todas as categorias</option></select>
-  </div>
-  <div id="grid" class="grid"><article class="card" data-name="FEM" data-category="Bem-estar">
-      <div class="photo">
-        <div class="fallback">FEM<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/fem-suplemento-alimentar-em-po-sabor-de-morango-supernutriomni-omnilife-7375400.jpg?v=1761754419&amp;width=700" alt="FEM" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Bem-estar</div><h3>FEM</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 1,85</div>
-      <button class="add" type="button" data-name="FEM">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="HOMO" data-category="Bem-estar">
-      <div class="photo">
-        <div class="fallback">HOMO<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/homo-omnilife-754269.jpg?v=1725577210&amp;width=1600" alt="HOMO" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Bem-estar</div><h3>HOMO</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 1,85</div>
-      <button class="add" type="button" data-name="HOMO">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="AOE CX" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">AOE CX<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://cdn.awsli.com.br/2500x2500/1985/1985019/produto/108706313/null651-grxvtp.jpg" alt="AOE CX" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>AOE CX</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,60</div>
-      <button class="add" type="button" data-name="AOE CX">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="OMNIVIU" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">OMNIVIU<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/5827415.png" alt="OMNIVIU" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIVIU</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,65</div>
-      <button class="add" type="button" data-name="OMNIVIU">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="UZO (USO)" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">UZO (USO)<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://portal.omnilife.com/uploads/images/products/detail/cr/new/3875700.png?mobile=1" alt="UZO (USO)" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>UZO (USO)</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 5,00</div>
-      <button class="add" type="button" data-name="UZO (USO)">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="AOE LIQ" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">AOE LIQ<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/aoe-supreme-suplemento-alimentar-liquido-de-vitamina-e-sabor-de-manga-maracuja-e-aloe-vera-supernutriomni-omnilife-3738638.jpg?v=1761754420&amp;width=800" alt="AOE LIQ" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>AOE LIQ</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 1,35</div>
-      <button class="add" type="button" data-name="AOE LIQ">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="KENYAN" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">KENYAN<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/kenyan-omnilife-927740_1600x.jpg?v=1733277392" alt="KENYAN" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>KENYAN</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,00</div>
-      <button class="add" type="button" data-name="KENYAN">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="MAGNUS EV" data-category="Energia e rotina">
-      <div class="photo">
-        <div class="fallback">MAGNUS EV<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/magnus-omnilife-novo-456056.jpg?v=1753243240&amp;width=1024" alt="MAGNUS EV" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Energia e rotina</div><h3>MAGNUS EV</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,30</div>
-      <button class="add" type="button" data-name="MAGNUS EV">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="STARBIEN" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">STARBIEN<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://d5gag3xtge2og.cloudfront.net/producao/35365339/G/starbien.webp" alt="STARBIEN" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>STARBIEN</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,05</div>
-      <button class="add" type="button" data-name="STARBIEN">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="ONECMIX" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">ONECMIX<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://s3-us-west-2.amazonaws.com/omnilife-products/countries/chi/thumbnail/6305929.png" alt="ONECMIX" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>ONECMIX</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,30</div>
-      <button class="add" type="button" data-name="ONECMIX">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="MAGNUS SUP" data-category="Energia e rotina">
-      <div class="photo">
-        <div class="fallback">MAGNUS SUP<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/2075722/2075722_mezclado.png" alt="MAGNUS SUP" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Energia e rotina</div><h3>MAGNUS SUP</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,30</div>
-      <button class="add" type="button" data-name="MAGNUS SUP">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="FIBER" data-category="Fibras">
-      <div class="photo">
-        <div class="fallback">FIBER<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/fiber-n-plus-suplemento-alimentar-de-vitaminas-minerais-e-fibra-em-po-sabor-pessego-supernutriomni-omnilife-3420947.jpg?v=1761754416&amp;width=1024" alt="FIBER" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Fibras</div><h3>FIBER</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,10</div>
-      <button class="add" type="button" data-name="FIBER">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="EGO 10" data-category="Bebidas">
-      <div class="photo">
-        <div class="fallback">EGO 10<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/4650609.png" alt="EGO 10" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Bebidas</div><h3>EGO 10</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 0,16</div>
-      <button class="add" type="button" data-name="EGO 10">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="TEATINO" data-category="Café e chá">
-      <div class="photo">
-        <div class="fallback">TEATINO<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://na-portal.omnilife.com/uploads/images/products/detail/mex/es_new/3505609/3505609.png" alt="TEATINO" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Café e chá</div><h3>TEATINO</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,40</div>
-      <button class="add" type="button" data-name="TEATINO">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="OMNIPLUS" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">OMNIPLUS<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/omniplus-omnilife-639785.jpg?v=1761216492&amp;width=700" alt="OMNIPLUS" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIPLUS</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,20</div>
-      <button class="add" type="button" data-name="OMNIPLUS">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="DOLCVITA" data-category="Fibras">
-      <div class="photo">
-        <div class="fallback">DOLCVITA<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://static.wixstatic.com/media/bd5555_8807b9384a3f4589a20d79b252df40d3~mv2.webp" alt="DOLCVITA" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Fibras</div><h3>DOLCVITA</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,40</div>
-      <button class="add" type="button" data-name="DOLCVITA">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="CAFELIFE" data-category="Café e chá">
-      <div class="photo">
-        <div class="fallback">CAFELIFE<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/cafelife-omnilife-357399_1600x.jpg?v=1753243935" alt="CAFELIFE" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Café e chá</div><h3>CAFELIFE</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 1,80</div>
-      <button class="add" type="button" data-name="CAFELIFE">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="P+ MAKER" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">P+ MAKER<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://static.wixstatic.com/media/98b1c6_4ab2fa45fc23446295045ba74e395d68~mv2.png/v1/fit/w_500%2Ch_500%2Cq_90/file.png" alt="P+ MAKER" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>P+ MAKER</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,40</div>
-      <button class="add" type="button" data-name="P+ MAKER">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="AQTUA" data-category="Energia e rotina">
-      <div class="photo">
-        <div class="fallback">AQTUA<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://i.ebayimg.com/images/g/YxAAAOSwlZhlf-wp/s-l1200.png" alt="AQTUA" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Energia e rotina</div><h3>AQTUA</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,70</div>
-      <button class="add" type="button" data-name="AQTUA">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="SHAKE" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">SHAKE<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/shake-supreme-suplemento-alimentar-de-vitaminas-e-minerais-em-po-sabor-de-cookies-e-creme-supernutriomni-omnilife-5250087.webp?v=1761754419" alt="SHAKE" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>SHAKE</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,60</div>
-      <button class="add" type="button" data-name="SHAKE">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="EGOLIFE" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">EGOLIFE<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://almacenspeedway.com/cdn/shop/files/D_Q_NP_2X_676082-MCO92253722562_092025-B.webp?v=1759238372&amp;width=720" alt="EGOLIFE" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>EGOLIFE</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,05</div>
-      <button class="add" type="button" data-name="EGOLIFE">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="OMNIOST" data-category="Vitaminas e minerais">
-      <div class="photo">
-        <div class="fallback">OMNIOST<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/omniost-supreme-omnilife-315227.webp?v=1721261495" alt="OMNIOST" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIOST</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,00</div>
-      <button class="add" type="button" data-name="OMNIOST">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="PUMP" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">PUMP<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://portal.omnilife.com/uploads/images/products/detail/bra/NEW/5470043.png" alt="PUMP" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>PUMP</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 2,60</div>
-      <button class="add" type="button" data-name="PUMP">ADICIONAR AO PEDIDO</button></div>
-    </article>
-<article class="card" data-name="OMNIMIX" data-category="Nutrição diária">
-      <div class="photo">
-        <div class="fallback">OMNIMIX<small>OMNILIFE</small></div>
-        <img loading="lazy" src="https://supernutriomni.com.br/cdn/shop/files/omnimix-supreme-omnilife-364006.jpg?v=1761216229&amp;width=1024" alt="OMNIMIX" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
-      </div>
-      <div class="cardbody"><div class="category">Nutrição diária</div><h3>OMNIMIX</h3>
-      <div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 3,10</div>
-      <button class="add" type="button" data-name="OMNIMIX">ADICIONAR AO PEDIDO</button></div>
-    </article></div><div id="empty" class="empty" hidden>Nenhum produto encontrado.</div>
- </section>
- <section class="info">
-  <article><h3>Escolha com facilidade</h3><p>Veja os produtos, pesquise pelo nome e adicione ao seu pedido.</p></article>
-  <article><h3>Atendimento humano</h3><p>Seu pedido é enviado para o WhatsApp da Luana para confirmar disponibilidade, entrega e pagamento.</p></article>
-  <article><h3>Informação transparente</h3><p>Consulte rótulos, ingredientes, porções e orientações oficiais antes de comprar.</p></article>
- </section>
- <section class="retail" id="revenda">
-  <div><div class="eyebrow">Uma oportunidade independente</div><h2>Quer conhecer a revenda?</h2><p>Converse comigo para entender cadastro, condições comerciais, descontos e como funciona a atividade de distribuidor independente. Não há garantia de renda; resultados dependem das vendas e das despesas.</p></div>
-  <a class="btn btn-white" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20conhecer%20a%20oportunidade%20de%20revenda%20Omnilife.">QUERO SABER MAIS</a> <a class="btn btn-white" href="https://portal.omnilife.com/cadastro?distributor_code=DBR0036866OSL">FAZER CADASTRO COM LUANA</a>
- </section>
- <section id="contato" class="section-head"><div><h2>Vamos conversar?</h2><p class="muted">Fale diretamente com Luana Oliveira.</p></div><a class="btn" style="background:#16834b;color:white" href="https://wa.me/5569999165081">CHAMAR NO WHATSAPP</a></section>
+<section id="catalogo">
+<div class="section-head"><div><h2>Catálogo de produtos</h2><p class="muted">Preços informados pela distribuidora. Escolha os itens e monte seu pedido.</p></div><div class="muted">24 produtos · preços atualizados</div></div>
+<div class="tools">
+<input aria-label="Buscar produto" id="search" placeholder="Buscar produto..." type="search"/>
+<select aria-label="Filtrar categoria" id="category"><option value="">Todas as categorias</option></select>
+</div>
+<div class="grid" id="grid"><article class="card" data-category="Bem-estar" data-name="FEM" data-price-cents="18500">
+<div class="photo">
+<div class="fallback">FEM<small>OMNILIFE</small></div>
+<img alt="FEM" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/fem-suplemento-alimentar-em-po-sabor-de-morango-supernutriomni-omnilife-7375400.jpg?v=1761754419&amp;width=700"/>
+</div>
+<div class="cardbody"><div class="category">Bem-estar</div><h3>FEM</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 185,00</div>
+<button class="add" data-name="FEM" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Bem-estar" data-name="HOMO" data-price-cents="18500">
+<div class="photo">
+<div class="fallback">HOMO<small>OMNILIFE</small></div>
+<img alt="HOMO" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/homo-omnilife-754269.jpg?v=1725577210&amp;width=1600"/>
+</div>
+<div class="cardbody"><div class="category">Bem-estar</div><h3>HOMO</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 185,00</div>
+<button class="add" data-name="HOMO" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="AOE CX" data-price-cents="26000">
+<div class="photo">
+<div class="fallback">AOE CX<small>OMNILIFE</small></div>
+<img alt="AOE CX" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://cdn.awsli.com.br/2500x2500/1985/1985019/produto/108706313/null651-grxvtp.jpg"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>AOE CX</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 260,00</div>
+<button class="add" data-name="AOE CX" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="OMNIVIU" data-price-cents="26500">
+<div class="photo">
+<div class="fallback">OMNIVIU<small>OMNILIFE</small></div>
+<img alt="OMNIVIU" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/5827415.png"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIVIU</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 265,00</div>
+<button class="add" data-name="OMNIVIU" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="USO" data-price-cents="50000">
+<div class="photo">
+<div class="fallback">USO<small>OMNILIFE</small></div>
+<img alt="USO" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://portal.omnilife.com/uploads/images/products/detail/cr/new/3875700.png?mobile=1"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>USO</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 500,00</div>
+<button class="add" data-name="USO" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="AOE LIQ" data-price-cents="13500">
+<div class="photo">
+<div class="fallback">AOE LIQ<small>OMNILIFE</small></div>
+<img alt="AOE LIQ" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/aoe-supreme-suplemento-alimentar-liquido-de-vitamina-e-sabor-de-manga-maracuja-e-aloe-vera-supernutriomni-omnilife-3738638.jpg?v=1761754420&amp;width=800"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>AOE LIQ</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 135,00</div>
+<button class="add" data-name="AOE LIQ" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="KENYAN" data-price-cents="30000">
+<div class="photo">
+<div class="fallback">KENYAN<small>OMNILIFE</small></div>
+<img alt="KENYAN" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/kenyan-omnilife-927740_1600x.jpg?v=1733277392"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>KENYAN</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 300,00</div>
+<button class="add" data-name="KENYAN" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Energia e rotina" data-name="MAGNUS EV" data-price-cents="23000">
+<div class="photo">
+<div class="fallback">MAGNUS EV<small>OMNILIFE</small></div>
+<img alt="MAGNUS EV" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/magnus-omnilife-novo-456056.jpg?v=1753243240&amp;width=1024"/>
+</div>
+<div class="cardbody"><div class="category">Energia e rotina</div><h3>MAGNUS EV</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 230,00</div>
+<button class="add" data-name="MAGNUS EV" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="STARBIEN" data-price-cents="20500">
+<div class="photo">
+<div class="fallback">STARBIEN<small>OMNILIFE</small></div>
+<img alt="STARBIEN" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://d5gag3xtge2og.cloudfront.net/producao/35365339/G/starbien.webp"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>STARBIEN</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 205,00</div>
+<button class="add" data-name="STARBIEN" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="ONECMIX" data-price-cents="23000">
+<div class="photo">
+<div class="fallback">ONECMIX<small>OMNILIFE</small></div>
+<img alt="ONECMIX" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://s3-us-west-2.amazonaws.com/omnilife-products/countries/chi/thumbnail/6305929.png"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>ONECMIX</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 230,00</div>
+<button class="add" data-name="ONECMIX" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Energia e rotina" data-name="MAGNUS SUP" data-price-cents="23000">
+<div class="photo">
+<div class="fallback">MAGNUS SUP<small>OMNILIFE</small></div>
+<img alt="MAGNUS SUP" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/2075722/2075722_mezclado.png"/>
+</div>
+<div class="cardbody"><div class="category">Energia e rotina</div><h3>MAGNUS SUP</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 230,00</div>
+<button class="add" data-name="MAGNUS SUP" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Fibras" data-name="FIBER" data-price-cents="31000">
+<div class="photo">
+<div class="fallback">FIBER<small>OMNILIFE</small></div>
+<img alt="FIBER" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/fiber-n-plus-suplemento-alimentar-de-vitaminas-minerais-e-fibra-em-po-sabor-pessego-supernutriomni-omnilife-3420947.jpg?v=1761754416&amp;width=1024"/>
+</div>
+<div class="cardbody"><div class="category">Fibras</div><h3>FIBER</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 310,00</div>
+<button class="add" data-name="FIBER" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Bebidas" data-name="EGO 10" data-price-cents="1600">
+<div class="photo">
+<div class="fallback">EGO 10<small>OMNILIFE</small></div>
+<img alt="EGO 10" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://cdn.omnilife.com/public/uploads/images/products/detail/mex/es_new/4650609.png"/>
+</div>
+<div class="cardbody"><div class="category">Bebidas</div><h3>EGO 10</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 16,00</div>
+<button class="add" data-name="EGO 10" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Café e chá" data-name="TEATINO" data-price-cents="24000">
+<div class="photo">
+<div class="fallback">TEATINO<small>OMNILIFE</small></div>
+<img alt="TEATINO" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://na-portal.omnilife.com/uploads/images/products/detail/mex/es_new/3505609/3505609.png"/>
+</div>
+<div class="cardbody"><div class="category">Café e chá</div><h3>TEATINO</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 240,00</div>
+<button class="add" data-name="TEATINO" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="OMNIPLUS" data-price-cents="32000">
+<div class="photo">
+<div class="fallback">OMNIPLUS<small>OMNILIFE</small></div>
+<img alt="OMNIPLUS" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/omniplus-omnilife-639785.jpg?v=1761216492&amp;width=700"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIPLUS</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 320,00</div>
+<button class="add" data-name="OMNIPLUS" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Fibras" data-name="DOLCVITA" data-price-cents="24000">
+<div class="photo">
+<div class="fallback">DOLCVITA<small>OMNILIFE</small></div>
+<img alt="DOLCVITA" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://static.wixstatic.com/media/bd5555_8807b9384a3f4589a20d79b252df40d3~mv2.webp"/>
+</div>
+<div class="cardbody"><div class="category">Fibras</div><h3>DOLCVITA</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 240,00</div>
+<button class="add" data-name="DOLCVITA" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Café e chá" data-name="CAFELIFE" data-price-cents="18000">
+<div class="photo">
+<div class="fallback">CAFELIFE<small>OMNILIFE</small></div>
+<img alt="CAFELIFE" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/cafelife-omnilife-357399_1600x.jpg?v=1753243935"/>
+</div>
+<div class="cardbody"><div class="category">Café e chá</div><h3>CAFELIFE</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 180,00</div>
+<button class="add" data-name="CAFELIFE" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="P+ MAKER" data-price-cents="34000">
+<div class="photo">
+<div class="fallback">P+ MAKER<small>OMNILIFE</small></div>
+<img alt="P+ MAKER" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://static.wixstatic.com/media/98b1c6_4ab2fa45fc23446295045ba74e395d68~mv2.png/v1/fit/w_500%2Ch_500%2Cq_90/file.png"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>P+ MAKER</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 340,00</div>
+<button class="add" data-name="P+ MAKER" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Energia e rotina" data-name="AQTUA" data-price-cents="37000">
+<div class="photo">
+<div class="fallback">AQTUA<small>OMNILIFE</small></div>
+<img alt="AQTUA" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://i.ebayimg.com/images/g/YxAAAOSwlZhlf-wp/s-l1200.png"/>
+</div>
+<div class="cardbody"><div class="category">Energia e rotina</div><h3>AQTUA</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 370,00</div>
+<button class="add" data-name="AQTUA" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="SHAKE" data-price-cents="26000">
+<div class="photo">
+<div class="fallback">SHAKE<small>OMNILIFE</small></div>
+<img alt="SHAKE" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/shake-supreme-suplemento-alimentar-de-vitaminas-e-minerais-em-po-sabor-de-cookies-e-creme-supernutriomni-omnilife-5250087.webp?v=1761754419"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>SHAKE</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 260,00</div>
+<button class="add" data-name="SHAKE" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="EGOLIFE" data-price-cents="20500">
+<div class="photo">
+<div class="fallback">EGOLIFE<small>OMNILIFE</small></div>
+<img alt="EGOLIFE" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://almacenspeedway.com/cdn/shop/files/D_Q_NP_2X_676082-MCO92253722562_092025-B.webp?v=1759238372&amp;width=720"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>EGOLIFE</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 205,00</div>
+<button class="add" data-name="EGOLIFE" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Vitaminas e minerais" data-name="OMNIOST" data-price-cents="30000">
+<div class="photo">
+<div class="fallback">OMNIOST<small>OMNILIFE</small></div>
+<img alt="OMNIOST" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/omniost-supreme-omnilife-315227.webp?v=1721261495"/>
+</div>
+<div class="cardbody"><div class="category">Vitaminas e minerais</div><h3>OMNIOST</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 300,00</div>
+<button class="add" data-name="OMNIOST" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="PUMP" data-price-cents="26000">
+<div class="photo">
+<div class="fallback">PUMP<small>OMNILIFE</small></div>
+<img alt="PUMP" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://portal.omnilife.com/uploads/images/products/detail/bra/NEW/5470043.png"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>PUMP</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 260,00</div>
+<button class="add" data-name="PUMP" type="button">ADICIONAR AO PEDIDO</button></div>
+</article>
+<article class="card" data-category="Nutrição diária" data-name="OMNIMIX" data-price-cents="31000">
+<div class="photo">
+<div class="fallback">OMNIMIX<small>OMNILIFE</small></div>
+<img alt="OMNIMIX" loading="lazy" onerror="this.style.display='none'; this.previousElementSibling.style.display='flex'" onload="this.previousElementSibling.style.display='none'" src="https://supernutriomni.com.br/cdn/shop/files/omnimix-supreme-omnilife-364006.jpg?v=1761216229&amp;width=1024"/>
+</div>
+<div class="cardbody"><div class="category">Nutrição diária</div><h3>OMNIMIX</h3>
+<div class="desc">Consulte apresentação, composição, disponibilidade e condições de uso no rótulo e no guia oficial.</div><div class="price">R$ 310,00</div>
+<button class="add" data-name="OMNIMIX" type="button">ADICIONAR AO PEDIDO</button></div>
+</article></div><div class="empty" hidden="" id="empty">Nenhum produto encontrado.</div>
+</section>
+<section class="info">
+<article><h3>Escolha com facilidade</h3><p>Veja os produtos, pesquise pelo nome e adicione ao seu pedido.</p></article>
+<article><h3>Atendimento humano</h3><p>Seu pedido é enviado para o WhatsApp da Luana para confirmar disponibilidade, entrega e pagamento.</p></article>
+<article><h3>Informação transparente</h3><p>Consulte rótulos, ingredientes, porções e orientações oficiais antes de comprar.</p></article>
+</section>
+<section class="retail" id="revenda">
+<div><div class="eyebrow">Uma oportunidade independente</div><h2>Quer conhecer a revenda?</h2><p>Converse comigo para entender cadastro, condições comerciais, descontos e como funciona a atividade de distribuidor independente. Não há garantia de renda; resultados dependem das vendas e das despesas.</p></div>
+<a class="btn btn-white" href="https://wa.me/5569999165081?text=Ol%C3%A1%2C%20Luana!%20Quero%20conhecer%20a%20oportunidade%20de%20revenda%20Omnilife.">QUERO SABER MAIS</a> <a class="btn btn-white" href="https://portal.omnilife.com/cadastro?distributor_code=DBR0036866OSL">FAZER CADASTRO COM LUANA</a>
+</section>
+<section class="section-head" id="contato"><div><h2>Vamos conversar?</h2><p class="muted">Fale diretamente com Luana Oliveira.</p></div><a class="btn" href="https://wa.me/5569999165081" style="background:#16834b;color:white">CHAMAR NO WHATSAPP</a></section>
 </main>
 <footer>
- <div class="logo">LU <span>OMNILIFE</span></div>
- <div class="social">
-  <a href="https://www.instagram.com/luomnilife/" target="_blank" rel="noopener">Instagram @luomnilife</a>
-  <a href="https://share.google/mxwTHJD9iGb4Q3sur" target="_blank" rel="noopener">Perfil no Google</a>
-  <a href="https://wa.me/5569999165081" target="_blank" rel="noopener">WhatsApp</a>
- </div>
- <p class="disclaimer">Site de distribuidora independente. Não é o portal corporativo da OMNILIFE. Produtos nutricionais não são medicamentos. Imagens ilustrativas dos produtos obtidas em páginas e materiais oficiais da marca; podem ocorrer variações de embalagem. Preços conforme lista atualizada fornecida pela distribuidora; confirme disponibilidade, descontos, frete e prazo no atendimento. Disponibilidade, frete, pagamento, descontos e condições comerciais serão confirmados no atendimento.</p>
- <p>© <span id="year"></span> Lu Omnilife · Luana Oliveira</p>
+<div class="logo">LU <span>OMNILIFE</span></div>
+<div class="social">
+<a href="https://www.instagram.com/luomnilife/" rel="noopener" target="_blank">Instagram @luomnilife</a>
+<a href="https://share.google/mxwTHJD9iGb4Q3sur" rel="noopener" target="_blank">Perfil no Google</a>
+<a href="https://wa.me/5569999165081" rel="noopener" target="_blank">WhatsApp</a>
+</div>
+<p class="disclaimer">Site de distribuidora independente. Não é o portal corporativo da OMNILIFE. Produtos nutricionais não são medicamentos. Imagens ilustrativas dos produtos obtidas em páginas e materiais oficiais da marca; podem ocorrer variações de embalagem. Preços conforme lista atualizada fornecida pela distribuidora; confirme disponibilidade, descontos, frete e prazo no atendimento. Disponibilidade, frete, pagamento, descontos e condições comerciais serão confirmados no atendimento.</p>
+<p>© <span id="year"></span> Lu Omnilife · Luana Oliveira</p>
 </footer>
 <button class="cartbar" id="openCart">MEU PEDIDO <span class="cartcount" id="count">0</span></button>
-<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Seu pedido">
- <div class="drawer">
-  <div class="drawerhead"><h2>Seu pedido</h2><button id="closeCart" aria-label="Fechar">×</button></div>
-  <p class="muted">Revise os produtos e envie sua lista para o WhatsApp.</p>
-  <div id="cartItems"></div>
-  <div class="total" id="total">Total: R$ 0,00</div>
-  <button class="checkout" id="checkout">ENVIAR PEDIDO PELO WHATSAPP</button>
-  <p class="muted">O envio abre uma conversa com Luana. Valores, disponibilidade, entrega e pagamento serão confirmados no atendimento.</p>
- </div>
+<div aria-label="Seu pedido" aria-modal="true" class="overlay" id="overlay" role="dialog">
+<div class="drawer">
+<div class="drawerhead"><h2>Seu pedido</h2><button aria-label="Fechar" id="closeCart">×</button></div>
+<p class="muted">Revise os produtos e envie sua lista para o WhatsApp.</p>
+<div id="cartItems"></div>
+<div class="total" id="total">Total: R$ 0,00</div>
+<button class="checkout" id="checkout">ENVIAR PEDIDO PELO WHATSAPP</button>
+<p class="muted">O envio abre uma conversa com Luana. Valores, disponibilidade, entrega e pagamento serão confirmados no atendimento.</p>
+</div>
 </div>
 <script>
 (() => {
@@ -364,7 +371,7 @@ footer p{color:#d6c8dc;font-size:12px;line-height:1.6}
   const money = n => n.toLocaleString("pt-BR", {style:"currency", currency:"BRL"});
   const products = cards.map(card => ({
     name: card.dataset.name,
-    price: Number(card.querySelector(".price").textContent.replace(/[^\d,]/g,"").replace(".","").replace(",", ".")),
+    price: Number(card.dataset.priceCents) / 100,
     category: card.dataset.category
   }));
 
